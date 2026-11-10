@@ -78,7 +78,6 @@ PRODUCT_PACKAGES += \
     libplayready \
     libplayreadymediadrmplugin \
     libsecmem \
-    libwifi-hal-default \
     libHwAudio_dcvdec \
     libHwAudio_dtshd \
     android.hardware.oemlock@1.0-service.droidlogic.xml \
