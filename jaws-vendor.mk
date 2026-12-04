@@ -6,6 +6,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/jaws
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/jaws/proprietary/odm/etc/firmware/firmware.le:$(TARGET_COPY_OUT_ODM)/etc/firmware/firmware.le \
     vendor/xiaomi/jaws/proprietary/product/etc/permissions/nrdp.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/nrdp.xml \
     vendor/xiaomi/jaws/proprietary/product/etc/sysconfig/netflix.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/netflix.xml \
     vendor/xiaomi/jaws/proprietary/recovery/root/lib/firmware/bt_7663.cfg:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/bt_7663.cfg \
@@ -41,6 +42,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.playready.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.playready.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/android.hardware.security.keymint-service.amlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.amlogic.rc \
+    vendor/xiaomi/jaws/proprietary/vendor/etc/init/hdcp_tx22.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hdcp_tx22.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/hw/init.xiaomi.bt_pf_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.xiaomi.bt_pf_server.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/mesondisplay.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/mesondisplay.cfg \
     vendor/xiaomi/jaws/proprietary/vendor/etc/permissions/android.hardware.hardware_keystore.amlogic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hardware_keystore.amlogic.xml \
@@ -84,6 +86,7 @@ PRODUCT_PACKAGES += \
     android.hardware.security.keymint-service.amlogic.xml \
     manifest_android.hardware.drm@1.4-service.playready.xml \
     bt_platform_server \
+    hdcp_tx22 \
     android.hardware.bluetooth@1.1-service-xiaomi \
     android.hardware.drm@1.4-service.playready \
     android.hardware.oemlock@1.0-service.droidlogic \

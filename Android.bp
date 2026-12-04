@@ -479,6 +479,33 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
+    name: "hdcp_tx22",
+    owner: "xiaomi",
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/bin/hdcp_tx22",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libdl",
+                "libc",
+                "libm",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
     name: "android.hardware.bluetooth@1.1-service-xiaomi",
     owner: "xiaomi",
     target: {
