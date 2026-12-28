@@ -527,6 +527,9 @@ cc_prebuilt_binary {
     prefer: true,
     relative_install_path: "hw",
     soc_specific: true,
+    overrides: [
+        "android.hardware.bluetooth@1.1-service-droidlogic",
+    ],
 }
 
 cc_prebuilt_binary {
