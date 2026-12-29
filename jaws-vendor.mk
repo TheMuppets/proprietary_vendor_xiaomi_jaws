@@ -38,11 +38,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/jaws/proprietary/vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a1_23_Update.bin:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a1_23_Update.bin \
     vendor/xiaomi/jaws/proprietary/vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a1_25_Update.bin:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a1_25_Update.bin \
     vendor/xiaomi/jaws/proprietary/vendor/etc/bluetooth/bt_rc_name.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/bt_rc_name.conf \
-    vendor/xiaomi/jaws/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-xiaomi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-xiaomi.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.playready.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.playready.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/android.hardware.security.keymint-service.amlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.amlogic.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/init/hdcp_tx22.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hdcp_tx22.rc \
-    vendor/xiaomi/jaws/proprietary/vendor/etc/init/hw/init.xiaomi.bt_pf_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.xiaomi.bt_pf_server.rc \
     vendor/xiaomi/jaws/proprietary/vendor/etc/mesondisplay.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/mesondisplay.cfg \
     vendor/xiaomi/jaws/proprietary/vendor/etc/permissions/android.hardware.hardware_keystore.amlogic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hardware_keystore.amlogic.xml \
     vendor/xiaomi/jaws/proprietary/vendor/etc/permissions/droidlogic.software.netflix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/droidlogic.software.netflix.xml \
@@ -67,14 +65,13 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/jaws/proprietary/vendor/lib/teetz/ff2a4bea-ef6d-11e6-89cc-d4ae52a7b3b3.ta:$(TARGET_COPY_OUT_VENDOR)/lib/teetz/ff2a4bea-ef6d-11e6-89cc-d4ae52a7b3b3.ta
 
 PRODUCT_PACKAGES += \
-    android.hardware.bluetooth@1.0-impl-xiaomiex \
     lib_android_keymaster_akeymint_utils \
     libacppcose_rkp \
     libakeymint \
     libakeymint_remote_prov_support \
     libamavutils \
     libbluetooth_mtk_mi \
-    libbt-vendor-mtk \
+    libbt-vendor \
     liboemcrypto \
     libplayready \
     libplayreadymediadrmplugin \
@@ -83,8 +80,6 @@ PRODUCT_PACKAGES += \
     libHwAudio_dtshd \
     android.hardware.security.keymint-service.amlogic.xml \
     manifest_android.hardware.drm@1.4-service.playready.xml \
-    bt_platform_server \
     hdcp_tx22 \
-    android.hardware.bluetooth@1.1-service-xiaomi \
     android.hardware.drm@1.4-service.playready \
     android.hardware.security.keymint-service.amlogic
